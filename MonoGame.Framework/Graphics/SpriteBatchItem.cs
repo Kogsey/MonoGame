@@ -88,6 +88,15 @@ namespace Microsoft.Xna.Framework.Graphics
             vertexBR.TextureCoordinate.Y = texCoordBR.Y;
         }
 
+        public void FlipTextureCoords(SpriteEffects effects)
+        {
+            SpriteEffectsUtils.FlipTextureCoords(effects,
+                ref vertexTL.TextureCoordinate,
+                ref vertexTR.TextureCoordinate,
+                ref vertexBL.TextureCoordinate,
+                ref vertexBR.TextureCoordinate);
+        }
+
         public void Set(float x, float y, float w, float h, Color color,
             Vector2 texCoordTL, Vector2 texCoordTR, Vector2 texCoordBL, Vector2 texCoordBR, float depth)
         {
